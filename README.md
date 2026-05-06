@@ -529,15 +529,6 @@ npm run dev
 
 ---
 
-## API Documentation
-
-Full API documentation available at:
-- [API_DOCS.md](./API_DOCS.md) - Complete endpoint reference
-- [FRONTEND_INTEGRATION.md](./FRONTEND_INTEGRATION.md) - Frontend integration guide
-- [API_EXAMPLES.json](./API_EXAMPLES.json) - Request/response examples
-
----
-
 ## Security Considerations
 
 1. **On-chain Verification**: Purchase status is always verified on-chain
